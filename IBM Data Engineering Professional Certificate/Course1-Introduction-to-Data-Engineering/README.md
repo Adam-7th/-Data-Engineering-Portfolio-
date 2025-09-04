@@ -5,10 +5,7 @@
 **Instructors:** Rav Ahuja & Priya Kapoor  
 **Duration:** 4 days intensive  
 **Level:** Beginner  
-**Certificate:** Shareable on LinkedIn  
 **Goal:** Gain foundational knowledge in Data Engineering, hands-on experience, and preparation for an entry-level role.
-
----
 
 ## 🌟 My Learning Goals
 1. Understand the **data engineering ecosystem** and the role of Data Engineers, Analysts, and Scientists.
@@ -17,7 +14,6 @@
 4. Understand **data platform architecture, security, governance, and compliance**.
 5. Prepare for a career in **Data Engineering** by learning best practices and exploring career pathways.
 
----
 
 ## 📅 Day 1: Introduction & Modern Data Ecosystem
 
@@ -37,8 +33,6 @@
 **Hands-On / Activities:**
 - Took notes on daily tasks of Data Engineers
 - Practiced writing **sample SQL queries** on provided examples
-
----
 
 ## 📅 Day 2: Data Types, Repositories, and Tools
 
@@ -64,7 +58,6 @@
 - Choosing the right data repository depends on **data type, usage patterns, and scalability**
 - Hands-on practice reinforces understanding of databases and data storage
 
----
 
 ## 📅 Day 3: Data Engineering Lifecycle & Platforms
 
@@ -84,8 +77,6 @@
 **Key Takeaways:**
 - Understanding the full **data lifecycle** is critical
 - Hands-on ETL and query practice builds confidence
-
----
 
 ## 📅 Day 4: Career Paths, Employer Expectations & Advice
 
@@ -109,7 +100,6 @@
 - Continuous learning and practice are essential
 - Sharing knowledge is both learning and portfolio-building
 
----
 
 ## 🛠 Skills I Gained
 
@@ -129,7 +119,6 @@
 - Problem-solving
 - Collaboration & Communication
 
----
 
 ## 🔗 References & Resources
 - [Course: Introduction to Data Engineering](https://www.coursera.org/learn/introduction-to-data-engineering)  
@@ -137,7 +126,6 @@
 - [Apache Hadoop](https://hadoop.apache.org/)  
 - [Apache Spark](https://spark.apache.org/)
 
----
 
 ## 🌟 Reflection
 - Completed course in **4 days**, full-time intensive  
@@ -145,12 +133,12 @@
 - Built a **solid foundation for entry-level Data Engineering work**  
 - Documented everything in GitHub for **portfolio building**  
 
----
+
 
 ## 🔗 My Profiles
 - GitHub: [https://github.com/Adam-7th](https://github.com/Adam-7th)  
 - LinkedIn: [https://www.linkedin.com/in/henok-tariku1012/](https://www.linkedin.com/in/henok-tariku1012/)  
 
----
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/0d3e7278-29ab-4797-9596-6d51b18cf3b4" />
 
 > This journal captures my detailed learning journey, labs, daily reflections, skills gained, and career preparation in Data Engineering.  
